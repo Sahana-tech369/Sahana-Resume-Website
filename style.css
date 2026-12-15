@@ -1,0 +1,251 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #142850, #27496d);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #091d36;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #00a8cc;
+    border-radius: 5px;
+}
+
+/* Home Page */
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(120deg, #dbeafe, #e0f2fe);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: #142850;
+    margin-bottom: 10px;
+}
+
+.hero h3 {
+    color: #0077a8;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+/* Profile Section */
+
+.profile {
+    text-align: center;
+    padding: 20px;
+    background: #eaf6ff;
+    border-radius: 8px;
+    margin-bottom: 25px;
+}
+
+.profile h2 {
+    color: #142850;
+    font-size: 28px;
+}
+
+/* Sections */
+
+section {
+    margin-bottom: 25px;
+}
+
+section h2 {
+    color: #0077a8;
+    border-bottom: 2px solid #00a8cc;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #142850;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #edf5fc;
+}
+
+/* Bio-data Table */
+
+.bio-table th {
+    width: 35%;
+    background-color: #eaf6ff;
+    color: #142850;
+}
+
+.center {
+    text-align: center;
+    color: #142850;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    background-color: #0077a8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 8px 4px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #142850;
+}
+
+/* Footer */
+
+footer {
+    background-color: #091d36;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .container {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+/* Print Styling */
+
+@media print {
+
+    nav, footer, .btn {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    .container {
+        box-shadow: none;
+        margin: 0;
+        max-width: 100%;
+    }
+}
